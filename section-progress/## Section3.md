@@ -79,6 +79,19 @@ Bạn trả lời và giải thích lý do chọn, mình chưa đưa đáp án. 
 
 Chọn **Singapore (ap-southeast-1)**: gần Việt Nam nhất (khoảng 30-50ms), đủ service, có 3 AZ. Các region mới như Thái Lan (ap-southeast-7) hay Malaysia (ap-southeast-5) cũng gần nhưng ít service hơn và giá có thể khác.
 
+```
+Region: Singapore
+├── AZ-a
+│   ├── DC 1  ← (nhiều server vật lý, nhiều khách hàng AWS dùng chung)
+│   ├── DC 2
+│   └── DC 3
+├── AZ-b
+│   ├── DC 4
+│   └── DC 5
+└── AZ-c
+    └── DC 6
+```
+
 **Lưu ý:** AWS chưa có region ở Việt Nam. Với app tài chính, bạn nên kiểm tra quy định lưu trữ dữ liệu tại Việt Nam (Luật An ninh mạng, Nghị định 53/2022) và yêu cầu của NHNN nếu có liên quan thanh toán hoặc ví điện tử. Mình không phải luật sư, nên nên xác nhận với bên pháp lý.
 
 ## 2. Sơ đồ tổng quan

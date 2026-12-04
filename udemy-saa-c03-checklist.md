@@ -42,22 +42,22 @@ _0 / 3 | 13min_
 
 _0 / 21 | 57min_
 
-- [ ] 11. [IAM Introduction: Users, Groups, Policies](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26097996) · 3min
-- [ ] 12. [IAM Users & Groups Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098012) · 6min
-- [ ] 13. [AWS Console Simultaneous Sign-in](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/51960287) · 2min
-- [ ] 14. [IAM Policies](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26623458) · 3min
-- [ ] 15. [IAM Policies Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098018) · 8min
-- [ ] 16. [IAM MFA Overview](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098020) · 4min
-- [ ] 17. [IAM MFA Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098028) · 4min
-- [ ] 18. [AWS Access Keys, CLI and SDK](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098034) · 4min
-- [ ] 19. [AWS CLI Setup on Windows](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/13528246) · 2min
-- [ ] 20. [AWS CLI Setup on Mac OS X](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/13528248) · 1min
-- [ ] 21. [AWS CLI Setup on Linux](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/13528250) · 2min
-- [ ] 22. [AWS CLI Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098056) · 4min
+- [x] 11. [IAM Introduction: Users, Groups, Policies](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26097996) · 3min
+- [x] 12. [IAM Users & Groups Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098012) · 6min
+- [x] 13. [AWS Console Simultaneous Sign-in](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/51960287) · 2min
+- [x] 14. [IAM Policies](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26623458) · 3min
+- [x] 15. [IAM Policies Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098018) · 8min
+- [x] 16. [IAM MFA Overview](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098020) · 4min
+- [x] 17. [IAM MFA Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098028) · 4min
+- [x] 18. [AWS Access Keys, CLI and SDK](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098034) · 4min
+- [x] 19. [AWS CLI Setup on Windows](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/13528246) · 2min
+- [x] 20. [AWS CLI Setup on Mac OS X](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/13528248) · 1min
+- [x] 21. [AWS CLI Setup on Linux](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/13528250) · 2min
+- [x] 22. [AWS CLI Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098056) · 4min
 - [ ] 23. [AWS CloudShell: Region Availability](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26207478) 📄 · 1min
 - [ ] 24. [AWS CloudShell](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098060) · 4min
-- [ ] 25. [IAM Roles for AWS Services](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098066) · 2min
-- [ ] 26. [IAM Roles Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098068) · 2min
+- [x] 25. [IAM Roles for AWS Services](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098066) · 2min
+- [x] 26. [IAM Roles Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098068) · 2min
 - [ ] 27. [IAM Security Tools](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098070) · 1min
 - [ ] 28. [IAM Security Tools Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098074) · 2min
 - [ ] 29. [IAM Best Practices](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098082) · 1min
