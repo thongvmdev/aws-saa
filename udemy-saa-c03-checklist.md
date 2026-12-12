@@ -38,7 +38,7 @@ _0 / 3 | 13min_
 - [x] 9. [[Important] AWS Console UI Update](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/47890667) · 1min
 - [x] 10. [Tour of the AWS Console & Services in AWS](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26097980) · 4min
 
-## Section 4: IAM & AWS CLI
+## [x] Section 4: IAM & AWS CLI
 
 _0 / 21 | 57min_
 
@@ -54,14 +54,14 @@ _0 / 21 | 57min_
 - [x] 20. [AWS CLI Setup on Mac OS X](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/13528248) · 1min
 - [x] 21. [AWS CLI Setup on Linux](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/13528250) · 2min
 - [x] 22. [AWS CLI Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098056) · 4min
-- [ ] 23. [AWS CloudShell: Region Availability](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26207478) 📄 · 1min
-- [ ] 24. [AWS CloudShell](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098060) · 4min
+- [x] 23. [AWS CloudShell: Region Availability](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26207478) 📄 · 1min
+- [x] 24. [AWS CloudShell](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098060) · 4min
 - [x] 25. [IAM Roles for AWS Services](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098066) · 2min
 - [x] 26. [IAM Roles Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098068) · 2min
-- [ ] 27. [IAM Security Tools](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098070) · 1min
-- [ ] 28. [IAM Security Tools Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098074) · 2min
-- [ ] 29. [IAM Best Practices](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098082) · 1min
-- [ ] 30. [IAM Summary](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098086) · 1min
+- [x] 27. [IAM Security Tools](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098070) · 1min
+- [x] 28. [IAM Security Tools Hands On](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098074) · 2min
+- [x] 29. [IAM Best Practices](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098082) · 1min
+- [x] 30. [IAM Summary](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/lecture/26098086) · 1min
 - [ ] 1. [IAM & AWS CLI Quiz](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/quiz/5334490) ❓ Quiz
 
 ## Section 5: EC2 Fundamentals
